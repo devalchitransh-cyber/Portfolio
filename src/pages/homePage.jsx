@@ -2,7 +2,10 @@ import HeroSection from "../components/HeroSection"
 import AboutSection from "../components/aboutme"
 import EducationSection from "../components/education"
 import SkillSection from "../components/skill"
-const HomePage = () =>{
+import ExperienceSection from "../components/experience"
+import ProjectsSection from "../components/projects"
+import ContactSection from "../components/contact"
+const HomePage = () =>{ 
 
     return(
         <div>
@@ -10,6 +13,9 @@ const HomePage = () =>{
             <AboutSection/>
             <EducationSection/>
             <SkillSection/>
+            <ExperienceSection/>
+            <ProjectsSection/>
+            <ContactSection/>
         </div>
     )
 }
